@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1008875062954",
+    "project_id": "global-auth-app-182e2",
+    "storage_bucket": "global-auth-app-182e2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1008875062954:android:65145771fdcdfaff1a32d3",
+        "android_client_info": {
+          "package_name": "com.example.lab8"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1008875062954-jkdsc8827k40dbcjk1pd5nmffhob2eag.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYhOKXSz0oP3AuCPGSDLWoDS2igta7DSI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1008875062954-jkdsc8827k40dbcjk1pd5nmffhob2eag.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1008875062954-vek4i700hc7hm0tu2ujfdicriki2hpro.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.lab8"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
